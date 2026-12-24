@@ -1,3 +1,4 @@
+import os
 import mysql.connector
 import pandas as pd
 import streamlit as st
@@ -6,18 +7,18 @@ st.set_page_config(page_title="E-Commerce Sales", layout="wide")
 st.title("E-Commerce Sales Dashboard")
 st.caption("Sample data, sirf delivered orders")
 
-password = st.sidebar.text_input("MySQL password", type="password")
+password = os.getenv("MYSQL_PASSWORD", "")
 if not password:
-    st.info("Left side mein MySQL password daalo aur Enter dabao.")
+    st.error("MYSQL_PASSWORD set nahi hai. Terminal mein `export MYSQL_PASSWORD='your_password'` chala kar restart karo.")
     st.stop()
 
 try:
     con = mysql.connector.connect(
-        host="localhost",
-        port=3306,
-        user="root",
+        host=os.getenv("MYSQL_HOST", "localhost"),
+        port=int(os.getenv("MYSQL_PORT", "3306")),
+        user=os.getenv("MYSQL_USER", "root"),
         password=password,
-        database="ecommerce_project",
+        database=os.getenv("MYSQL_DATABASE", "ecommerce_project"),
     )
     cur = con.cursor()
     cur.execute("SELECT * FROM sales")
@@ -34,7 +35,8 @@ if df.empty:
 df["revenue"] = df["revenue"].astype(float)
 df["month"] = pd.to_datetime(df["order_date"]).dt.strftime("%Y-%m")
 
-city = st.sidebar.selectbox("City", ["All"] + sorted(df["city"].dropna().unique().tolist()))
+cities = sorted(df["city"].dropna().unique().tolist())
+city = st.sidebar.selectbox("City", ["All"] + cities)
 if city != "All":
     df = df[df["city"] == city]
 
