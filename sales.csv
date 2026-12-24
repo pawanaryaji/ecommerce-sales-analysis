@@ -1,0 +1,211 @@
+order_id,order_date,customer_id,customer,city,product_id,product,category,quantity,revenue
+101,2026-01-07,17,Nitin,Mumbai,5,Mixer,Home,2,6000.00
+102,2026-01-12,1,Aman,Delhi,6,Study Table,Home,3,12000.00
+102,2026-01-12,1,Aman,Delhi,10,Smartwatch,Electronics,1,3500.00
+104,2026-01-21,19,Sahil,Pune,2,Headphones,Electronics,3,4500.00
+104,2026-01-21,19,Sahil,Pune,7,Smartphone,Electronics,1,18000.00
+104,2026-01-21,19,Sahil,Pune,8,Jeans,Fashion,2,2400.00
+105,2026-01-24,2,Priya,Mumbai,8,Jeans,Fashion,1,1200.00
+106,2026-01-25,4,Sneha,Pune,2,Headphones,Electronics,1,1500.00
+107,2026-01-26,20,Divya,Jaipur,6,Study Table,Home,3,12000.00
+108,2026-01-30,1,Aman,Delhi,10,Smartwatch,Electronics,2,7000.00
+109,2026-01-31,5,Vikas,Jaipur,6,Study Table,Home,1,4000.00
+109,2026-01-31,5,Vikas,Jaipur,10,Smartwatch,Electronics,2,7000.00
+110,2026-01-31,4,Sneha,Pune,5,Mixer,Home,1,3000.00
+110,2026-01-31,4,Sneha,Pune,8,Jeans,Fashion,1,1200.00
+110,2026-01-31,4,Sneha,Pune,10,Smartwatch,Electronics,1,3500.00
+111,2026-01-31,12,Kavita,Mumbai,1,Laptop,Electronics,1,45000.00
+111,2026-01-31,12,Kavita,Mumbai,3,T-Shirt,Fashion,1,500.00
+111,2026-01-31,12,Kavita,Mumbai,9,Cooker,Home,3,5400.00
+112,2026-02-01,13,Manish,Panipat,9,Cooker,Home,2,3600.00
+113,2026-02-01,3,Rahul,Panipat,6,Study Table,Home,2,8000.00
+113,2026-02-01,3,Rahul,Panipat,9,Cooker,Home,1,1800.00
+114,2026-02-02,9,Karan,Pune,4,Shoes,Fashion,1,2000.00
+114,2026-02-02,9,Karan,Pune,10,Smartwatch,Electronics,2,7000.00
+115,2026-02-03,9,Karan,Pune,1,Laptop,Electronics,1,45000.00
+115,2026-02-03,9,Karan,Pune,6,Study Table,Home,2,8000.00
+115,2026-02-03,9,Karan,Pune,9,Cooker,Home,2,3600.00
+116,2026-02-05,10,Pooja,Jaipur,6,Study Table,Home,1,4000.00
+116,2026-02-05,10,Pooja,Jaipur,8,Jeans,Fashion,2,2400.00
+117,2026-02-05,9,Karan,Pune,4,Shoes,Fashion,2,4000.00
+117,2026-02-05,9,Karan,Pune,6,Study Table,Home,3,12000.00
+117,2026-02-05,9,Karan,Pune,10,Smartwatch,Electronics,3,10500.00
+118,2026-02-07,1,Aman,Delhi,2,Headphones,Electronics,2,3000.00
+118,2026-02-07,1,Aman,Delhi,10,Smartwatch,Electronics,3,10500.00
+119,2026-02-07,8,Anjali,Panipat,7,Smartphone,Electronics,1,18000.00
+120,2026-02-09,12,Kavita,Mumbai,2,Headphones,Electronics,1,1500.00
+120,2026-02-09,12,Kavita,Mumbai,7,Smartphone,Electronics,1,18000.00
+120,2026-02-09,12,Kavita,Mumbai,8,Jeans,Fashion,3,3600.00
+122,2026-02-11,16,Simran,Delhi,10,Smartwatch,Electronics,3,10500.00
+123,2026-02-12,17,Nitin,Mumbai,3,T-Shirt,Fashion,3,1500.00
+123,2026-02-12,17,Nitin,Mumbai,9,Cooker,Home,1,1800.00
+124,2026-02-14,1,Aman,Delhi,9,Cooker,Home,3,5400.00
+125,2026-02-16,5,Vikas,Jaipur,4,Shoes,Fashion,1,2000.00
+126,2026-02-17,10,Pooja,Jaipur,10,Smartwatch,Electronics,2,7000.00
+127,2026-02-18,10,Pooja,Jaipur,1,Laptop,Electronics,1,45000.00
+129,2026-02-22,16,Simran,Delhi,3,T-Shirt,Fashion,1,500.00
+130,2026-03-01,5,Vikas,Jaipur,9,Cooker,Home,1,1800.00
+131,2026-03-02,12,Kavita,Mumbai,1,Laptop,Electronics,1,45000.00
+131,2026-03-02,12,Kavita,Mumbai,2,Headphones,Electronics,1,1500.00
+131,2026-03-02,12,Kavita,Mumbai,9,Cooker,Home,1,1800.00
+132,2026-03-02,10,Pooja,Jaipur,9,Cooker,Home,2,3600.00
+133,2026-03-05,19,Sahil,Pune,8,Jeans,Fashion,2,2400.00
+134,2026-03-08,18,Meena,Panipat,5,Mixer,Home,2,6000.00
+135,2026-03-10,18,Meena,Panipat,4,Shoes,Fashion,1,2000.00
+135,2026-03-10,18,Meena,Panipat,5,Mixer,Home,2,6000.00
+135,2026-03-10,18,Meena,Panipat,9,Cooker,Home,3,5400.00
+136,2026-03-12,5,Vikas,Jaipur,2,Headphones,Electronics,2,3000.00
+136,2026-03-12,5,Vikas,Jaipur,6,Study Table,Home,1,4000.00
+136,2026-03-12,5,Vikas,Jaipur,8,Jeans,Fashion,3,3600.00
+137,2026-03-15,3,Rahul,Panipat,2,Headphones,Electronics,3,4500.00
+137,2026-03-15,3,Rahul,Panipat,3,T-Shirt,Fashion,3,1500.00
+138,2026-03-19,13,Manish,Panipat,8,Jeans,Fashion,1,1200.00
+139,2026-03-19,4,Sneha,Pune,3,T-Shirt,Fashion,3,1500.00
+139,2026-03-19,4,Sneha,Pune,4,Shoes,Fashion,2,4000.00
+139,2026-03-19,4,Sneha,Pune,10,Smartwatch,Electronics,3,10500.00
+140,2026-03-19,14,Ritu,Pune,6,Study Table,Home,2,8000.00
+141,2026-03-19,3,Rahul,Panipat,6,Study Table,Home,3,12000.00
+142,2026-03-26,16,Simran,Delhi,7,Smartphone,Electronics,1,18000.00
+143,2026-03-27,12,Kavita,Mumbai,2,Headphones,Electronics,1,1500.00
+143,2026-03-27,12,Kavita,Mumbai,9,Cooker,Home,1,1800.00
+144,2026-03-28,4,Sneha,Pune,1,Laptop,Electronics,1,45000.00
+144,2026-03-28,4,Sneha,Pune,3,T-Shirt,Fashion,2,1000.00
+145,2026-04-01,5,Vikas,Jaipur,3,T-Shirt,Fashion,3,1500.00
+145,2026-04-01,5,Vikas,Jaipur,7,Smartphone,Electronics,1,18000.00
+146,2026-04-03,18,Meena,Panipat,2,Headphones,Electronics,1,1500.00
+146,2026-04-03,18,Meena,Panipat,5,Mixer,Home,3,9000.00
+147,2026-04-03,7,Rohit,Mumbai,5,Mixer,Home,1,3000.00
+148,2026-04-07,3,Rahul,Panipat,10,Smartwatch,Electronics,1,3500.00
+149,2026-04-16,3,Rahul,Panipat,8,Jeans,Fashion,1,1200.00
+152,2026-04-24,7,Rohit,Mumbai,5,Mixer,Home,1,3000.00
+152,2026-04-24,7,Rohit,Mumbai,9,Cooker,Home,2,3600.00
+153,2026-04-25,16,Simran,Delhi,5,Mixer,Home,2,6000.00
+155,2026-04-29,1,Aman,Delhi,9,Cooker,Home,2,3600.00
+157,2026-05-04,17,Nitin,Mumbai,4,Shoes,Fashion,1,2000.00
+157,2026-05-04,17,Nitin,Mumbai,5,Mixer,Home,2,6000.00
+157,2026-05-04,17,Nitin,Mumbai,9,Cooker,Home,1,1800.00
+158,2026-05-05,5,Vikas,Jaipur,1,Laptop,Electronics,1,45000.00
+158,2026-05-05,5,Vikas,Jaipur,3,T-Shirt,Fashion,1,500.00
+159,2026-05-07,3,Rahul,Panipat,3,T-Shirt,Fashion,1,500.00
+159,2026-05-07,3,Rahul,Panipat,7,Smartphone,Electronics,1,18000.00
+160,2026-05-08,3,Rahul,Panipat,4,Shoes,Fashion,1,2000.00
+160,2026-05-08,3,Rahul,Panipat,5,Mixer,Home,2,6000.00
+160,2026-05-08,3,Rahul,Panipat,9,Cooker,Home,3,5400.00
+161,2026-05-19,16,Simran,Delhi,1,Laptop,Electronics,1,45000.00
+161,2026-05-19,16,Simran,Delhi,8,Jeans,Fashion,2,2400.00
+163,2026-05-23,8,Anjali,Panipat,6,Study Table,Home,2,8000.00
+164,2026-05-26,3,Rahul,Panipat,4,Shoes,Fashion,3,6000.00
+165,2026-05-28,1,Aman,Delhi,3,T-Shirt,Fashion,2,1000.00
+166,2026-05-28,20,Divya,Jaipur,5,Mixer,Home,2,6000.00
+167,2026-05-29,9,Karan,Pune,10,Smartwatch,Electronics,2,7000.00
+168,2026-06-03,12,Kavita,Mumbai,3,T-Shirt,Fashion,1,500.00
+168,2026-06-03,12,Kavita,Mumbai,5,Mixer,Home,3,9000.00
+168,2026-06-03,12,Kavita,Mumbai,10,Smartwatch,Electronics,3,10500.00
+169,2026-06-03,15,Deepak,Jaipur,9,Cooker,Home,3,5400.00
+170,2026-06-07,20,Divya,Jaipur,10,Smartwatch,Electronics,3,10500.00
+171,2026-06-08,9,Karan,Pune,3,T-Shirt,Fashion,3,1500.00
+173,2026-06-10,19,Sahil,Pune,1,Laptop,Electronics,1,45000.00
+173,2026-06-10,19,Sahil,Pune,5,Mixer,Home,1,3000.00
+173,2026-06-10,19,Sahil,Pune,8,Jeans,Fashion,3,3600.00
+175,2026-06-24,17,Nitin,Mumbai,5,Mixer,Home,1,3000.00
+176,2026-06-25,8,Anjali,Panipat,2,Headphones,Electronics,3,4500.00
+176,2026-06-25,8,Anjali,Panipat,7,Smartphone,Electronics,1,18000.00
+176,2026-06-25,8,Anjali,Panipat,8,Jeans,Fashion,2,2400.00
+177,2026-06-25,11,Arjun,Delhi,2,Headphones,Electronics,3,4500.00
+178,2026-06-27,5,Vikas,Jaipur,3,T-Shirt,Fashion,2,1000.00
+178,2026-06-27,5,Vikas,Jaipur,10,Smartwatch,Electronics,1,3500.00
+179,2026-06-29,2,Priya,Mumbai,4,Shoes,Fashion,3,6000.00
+180,2026-07-01,17,Nitin,Mumbai,8,Jeans,Fashion,2,2400.00
+180,2026-07-01,17,Nitin,Mumbai,10,Smartwatch,Electronics,1,3500.00
+181,2026-07-03,19,Sahil,Pune,8,Jeans,Fashion,1,1200.00
+182,2026-07-05,11,Arjun,Delhi,4,Shoes,Fashion,1,2000.00
+182,2026-07-05,11,Arjun,Delhi,5,Mixer,Home,1,3000.00
+182,2026-07-05,11,Arjun,Delhi,7,Smartphone,Electronics,1,18000.00
+183,2026-07-07,20,Divya,Jaipur,3,T-Shirt,Fashion,3,1500.00
+183,2026-07-07,20,Divya,Jaipur,6,Study Table,Home,3,12000.00
+184,2026-07-10,18,Meena,Panipat,6,Study Table,Home,1,4000.00
+186,2026-07-17,17,Nitin,Mumbai,3,T-Shirt,Fashion,2,1000.00
+186,2026-07-17,17,Nitin,Mumbai,5,Mixer,Home,2,6000.00
+186,2026-07-17,17,Nitin,Mumbai,7,Smartphone,Electronics,1,18000.00
+187,2026-07-20,12,Kavita,Mumbai,1,Laptop,Electronics,1,45000.00
+187,2026-07-20,12,Kavita,Mumbai,6,Study Table,Home,2,8000.00
+188,2026-07-22,14,Ritu,Pune,1,Laptop,Electronics,1,45000.00
+189,2026-07-23,11,Arjun,Delhi,7,Smartphone,Electronics,1,18000.00
+192,2026-08-01,11,Arjun,Delhi,4,Shoes,Fashion,2,4000.00
+193,2026-08-03,15,Deepak,Jaipur,6,Study Table,Home,2,8000.00
+194,2026-08-03,1,Aman,Delhi,4,Shoes,Fashion,1,2000.00
+194,2026-08-03,1,Aman,Delhi,9,Cooker,Home,3,5400.00
+194,2026-08-03,1,Aman,Delhi,10,Smartwatch,Electronics,1,3500.00
+195,2026-08-03,15,Deepak,Jaipur,5,Mixer,Home,2,6000.00
+197,2026-08-06,15,Deepak,Jaipur,5,Mixer,Home,2,6000.00
+197,2026-08-06,15,Deepak,Jaipur,10,Smartwatch,Electronics,3,10500.00
+198,2026-08-07,9,Karan,Pune,2,Headphones,Electronics,1,1500.00
+198,2026-08-07,9,Karan,Pune,3,T-Shirt,Fashion,1,500.00
+198,2026-08-07,9,Karan,Pune,9,Cooker,Home,3,5400.00
+199,2026-08-09,17,Nitin,Mumbai,6,Study Table,Home,1,4000.00
+199,2026-08-09,17,Nitin,Mumbai,7,Smartphone,Electronics,1,18000.00
+199,2026-08-09,17,Nitin,Mumbai,8,Jeans,Fashion,3,3600.00
+200,2026-08-11,8,Anjali,Panipat,6,Study Table,Home,3,12000.00
+201,2026-08-17,3,Rahul,Panipat,4,Shoes,Fashion,3,6000.00
+201,2026-08-17,3,Rahul,Panipat,5,Mixer,Home,1,3000.00
+202,2026-08-18,15,Deepak,Jaipur,7,Smartphone,Electronics,1,18000.00
+203,2026-08-18,10,Pooja,Jaipur,8,Jeans,Fashion,2,2400.00
+205,2026-08-22,8,Anjali,Panipat,7,Smartphone,Electronics,1,18000.00
+206,2026-08-25,14,Ritu,Pune,1,Laptop,Electronics,1,45000.00
+206,2026-08-25,14,Ritu,Pune,3,T-Shirt,Fashion,2,1000.00
+206,2026-08-25,14,Ritu,Pune,5,Mixer,Home,1,3000.00
+209,2026-09-08,5,Vikas,Jaipur,8,Jeans,Fashion,1,1200.00
+210,2026-09-10,19,Sahil,Pune,3,T-Shirt,Fashion,1,500.00
+212,2026-09-12,15,Deepak,Jaipur,2,Headphones,Electronics,1,1500.00
+213,2026-09-12,11,Arjun,Delhi,7,Smartphone,Electronics,1,18000.00
+214,2026-09-12,10,Pooja,Jaipur,1,Laptop,Electronics,1,45000.00
+215,2026-09-17,19,Sahil,Pune,4,Shoes,Fashion,1,2000.00
+215,2026-09-17,19,Sahil,Pune,5,Mixer,Home,2,6000.00
+215,2026-09-17,19,Sahil,Pune,6,Study Table,Home,3,12000.00
+216,2026-09-20,19,Sahil,Pune,1,Laptop,Electronics,1,45000.00
+216,2026-09-20,19,Sahil,Pune,5,Mixer,Home,1,3000.00
+216,2026-09-20,19,Sahil,Pune,9,Cooker,Home,2,3600.00
+217,2026-09-26,15,Deepak,Jaipur,7,Smartphone,Electronics,1,18000.00
+218,2026-09-30,13,Manish,Panipat,6,Study Table,Home,3,12000.00
+219,2026-10-02,15,Deepak,Jaipur,1,Laptop,Electronics,1,45000.00
+219,2026-10-02,15,Deepak,Jaipur,4,Shoes,Fashion,3,6000.00
+219,2026-10-02,15,Deepak,Jaipur,5,Mixer,Home,3,9000.00
+220,2026-10-04,3,Rahul,Panipat,5,Mixer,Home,1,3000.00
+221,2026-10-08,9,Karan,Pune,2,Headphones,Electronics,2,3000.00
+221,2026-10-08,9,Karan,Pune,5,Mixer,Home,3,9000.00
+223,2026-10-09,2,Priya,Mumbai,7,Smartphone,Electronics,1,18000.00
+224,2026-10-10,2,Priya,Mumbai,7,Smartphone,Electronics,1,18000.00
+226,2026-10-13,8,Anjali,Panipat,1,Laptop,Electronics,1,45000.00
+226,2026-10-13,8,Anjali,Panipat,5,Mixer,Home,2,6000.00
+226,2026-10-13,8,Anjali,Panipat,7,Smartphone,Electronics,1,18000.00
+227,2026-10-14,12,Kavita,Mumbai,1,Laptop,Electronics,1,45000.00
+228,2026-10-16,3,Rahul,Panipat,2,Headphones,Electronics,3,4500.00
+228,2026-10-16,3,Rahul,Panipat,7,Smartphone,Electronics,1,18000.00
+229,2026-10-17,8,Anjali,Panipat,2,Headphones,Electronics,1,1500.00
+229,2026-10-17,8,Anjali,Panipat,7,Smartphone,Electronics,1,18000.00
+230,2026-10-20,17,Nitin,Mumbai,4,Shoes,Fashion,3,6000.00
+230,2026-10-20,17,Nitin,Mumbai,6,Study Table,Home,2,8000.00
+230,2026-10-20,17,Nitin,Mumbai,9,Cooker,Home,1,1800.00
+231,2026-10-20,15,Deepak,Jaipur,1,Laptop,Electronics,1,45000.00
+231,2026-10-20,15,Deepak,Jaipur,7,Smartphone,Electronics,1,18000.00
+231,2026-10-20,15,Deepak,Jaipur,10,Smartwatch,Electronics,2,7000.00
+232,2026-10-21,3,Rahul,Panipat,5,Mixer,Home,1,3000.00
+234,2026-10-23,2,Priya,Mumbai,5,Mixer,Home,1,3000.00
+234,2026-10-23,2,Priya,Mumbai,10,Smartwatch,Electronics,3,10500.00
+235,2026-10-23,3,Rahul,Panipat,2,Headphones,Electronics,2,3000.00
+237,2026-10-25,7,Rohit,Mumbai,3,T-Shirt,Fashion,2,1000.00
+237,2026-10-25,7,Rohit,Mumbai,4,Shoes,Fashion,2,4000.00
+238,2026-10-26,16,Simran,Delhi,9,Cooker,Home,1,1800.00
+239,2026-10-26,14,Ritu,Pune,7,Smartphone,Electronics,1,18000.00
+240,2026-10-27,3,Rahul,Panipat,6,Study Table,Home,1,4000.00
+240,2026-10-27,3,Rahul,Panipat,9,Cooker,Home,1,1800.00
+240,2026-10-27,3,Rahul,Panipat,10,Smartwatch,Electronics,2,7000.00
+241,2026-10-27,3,Rahul,Panipat,4,Shoes,Fashion,1,2000.00
+242,2026-11-01,15,Deepak,Jaipur,3,T-Shirt,Fashion,2,1000.00
+242,2026-11-01,15,Deepak,Jaipur,4,Shoes,Fashion,2,4000.00
+242,2026-11-01,15,Deepak,Jaipur,10,Smartwatch,Electronics,3,10500.00
+243,2026-11-08,9,Karan,Pune,5,Mixer,Home,2,6000.00
+244,2026-11-09,10,Pooja,Jaipur,5,Mixer,Home,1,3000.00
+244,2026-11-09,10,Pooja,Jaipur,10,Smartwatch,Electronics,2,7000.00
+245,2026-11-13,9,Karan,Pune,3,T-Shirt,Fashion,2,1000.00
+246,2026-11-18,20,Divya,Jaipur,7,Smartphone,Electronics,1,18000.00
